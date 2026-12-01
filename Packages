@@ -1,13 +1,13 @@
 Package: caddy-acid
-Version: 2.11.9~2026-11-29
+Version: 2.11.9~2026-12-01
 Architecture: amd64
 Maintainer: 0urr-acid
 Depends: bash-completion, passwd
 Filename: ./caddy-acid-latest.deb
-Size: 16349352
-MD5sum: 901f904881e38905af672302d3210376
-SHA1: a2c7aba8c1d59be431ad480ab238ebd7bc39b135
-SHA256: ac8f868ea26a27779d415a567ecb049bcdff9e57d9db64896d50b9d2f808ec61
+Size: 16349224
+MD5sum: 38d68cf0bf93a15cc27e54b75733cb73
+SHA1: 2b4d8d303d68644f7bd38a7ee1e85e802dec624d
+SHA256: 7a338dcba096817221f9be044a2da70130d36a40e1be77da1ae4cffb5c70a7e7
 Section: net
 Priority: optional
 Description: Caddy build
