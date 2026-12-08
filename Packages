@@ -4,10 +4,10 @@ Architecture: amd64
 Maintainer: 0urr-acid
 Depends: bash-completion, passwd
 Filename: ./caddy-acid-latest.deb
-Size: 16349336
-MD5sum: bd0819676cb02f5b95124553f46d421e
-SHA1: 5a732172a81342718c6fb25247c4277350f71cb0
-SHA256: 4d839f99933104e95285ae2afcb13deff25082dcd511b0e2e4c9c213344c466a
+Size: 16349274
+MD5sum: 8ef7a2f1e2500f217e97c0ae35322f82
+SHA1: 79bd6f0f656845cff211e38454dfbdaa41a4ca8a
+SHA256: fda9b96b5f84621dba82630fca078847536517cf5dd788cabe73a6e30f8e5413
 Section: net
 Priority: optional
 Description: Caddy build
