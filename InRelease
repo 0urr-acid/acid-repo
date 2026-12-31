@@ -1,36 +1,36 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Wed, 30 Dec 2026 20:01:13 +0000
+Date: Thu, 31 Dec 2026 20:23:18 +0000
 MD5Sum:
- 099adc6b086b1a8b978249c297e7eeb0              390 Packages
- 928a6add8738f7341cfe5086886944ab              316 Packages.gz
- 3a9ea1aa3b30409ecadbe2e861e3df2f               38 Release
+ 6acc406b53b9251cf522ef097e96e2d4              390 Packages
+ 152d8affe879af25975b60277f1f107c              316 Packages.gz
+ 572f12fdcdd075e8fbe66b641a5c960a               38 Release
 SHA1:
- f289400912889b7dd7e1aa9e9ec227964f2943ea              390 Packages
- 6480bf16a6084607616ddd790ef831ed0ef4e91a              316 Packages.gz
- cf8a0eb8976de16702aa5e76cc565100cf019b36               38 Release
+ 7fddc4659baae63cfc9775faec44d4e50e290fe0              390 Packages
+ eac86c055b1650975366fa59392c6de7fafcbb8e              316 Packages.gz
+ ff68644cb9aeb29a0dbb88a2bd66319decb3d846               38 Release
 SHA256:
- db2ffbf8ed703eb28001445cc6a2252ccfc214b2bbc16a5b80a942f2934ab2e7              390 Packages
- ba1ad23a1a7dcb2201e433a56c0794d710f7f2b76fcd7c5540c3d06075c12d19              316 Packages.gz
- 659e5404e2092f393498cfef39ad2b07cc5a25ac60dda6ff0f0043fd592b9a77               38 Release
+ 5c3d1e92e4ab05d742323e6bf561bf07ef8bccf0520a7e150444bcc168db64f7              390 Packages
+ 1cc22685b90076e161002cd7cabda241c63af013a0ac3e795d0f75c6fcf188c9              316 Packages.gz
+ 47ce64604e2ad20fc119b9d430be508618e3c5a17a9e3369f70e1444dab0d793               38 Release
 SHA512:
- 65e4b02e21df7fcaf5fba2425546c963a4c0522a8712cf6ef22710f2bcbd02595f6c444c77d8f4af1f9980b5943e957b0f01260083e583cc52003425b6f6aafe              390 Packages
- e8a94edd1a9f3a768456eb90c0e7c1230af270eea0c3c86f817481868137f5d36035b0fa92dc952dfc6c688c63f7fd749bbe10b6532a3b8c4a776a360b7182a7              316 Packages.gz
- 40f1a2916b1bf9e34f771e487b1b9abada2e32380a56667bd6946b01738f475b868fa6b637d41245df1590edfff54dac3fd1462d70823df2c1178be99fc30cf8               38 Release
+ 07c666a6618e42589e4dd12ad09b27a32bc1ac43d5fc8f848094cab2492cbfaac66acb58b3d47455ff7b8f5836dd338f76c211403728121feaeb40950e0ffb2c              390 Packages
+ 30b605fa84bbb5dde1374a88127143bf88a4ffc6a7d1371e933b780b84fbb27dbac7c7a91a9c07936065cb0d03f69c5164196f4263155c82815075203551fdb6              316 Packages.gz
+ 80096abaf0219565689d7fedac957918ef83ec83877b8d4c87035385ddb22dbd7519e7ef45f7080155f5a540df842e13b026c472a0e3ff167e7e4e3268c710b5               38 Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1vdkpuJ0TDta0yaldAAsx1ldkGwFAms1YwkACgkQdAAsx1ld
-kGztYhAAiPS+NjmWtCmFv9uHvXDjPopWBkVyJHs+qKI9K81+mh4yaCH5pGrnEbQJ
-swv03vWPsG6n1rTEFUdsTjRll/dTidvwI8Rs1W+Es0o33B7wcQi5SGc5Q14Y1Xey
-HMGPR+zsvU28bs4EInkIjsUlbaXbrm1mvmXiME/Mw8dOXf3S5DLd+VA1LNx3gLIK
-i6iOPHQhgeDJWHy99fO2XEvaiskgucfEA3vmbdmOJciTYb6y2egEe/4PJhhWNiaw
-ECLOCui9I8NGTaz73Hk8S36x+y7wEam7KDdTwa0JFUW/OKxvLekhw4wqCtK/j3ts
-uDhsxM34X9gLoJ/moH+lj1VL+xtgeERVd0Oo0N86ymYm9GFo4VTynLJobRDHi3ZQ
-WhinArkmc9WYtzGgAOykIx4oN47zZble5TRsA62tfjcdeiRUIQXshgrf1J3Iu5Ge
-sp50cD+ir7vKZ4XpP9N2KmNDlAY1QjlOvbfDPtarFTKmRY1UMKsNtICGX1/ndED6
-bv5E8yfVDeal5IvvTVq51ru3yrpVcHo5LmGHJXx2GvAiSJU9MTiY1d7xBG8JirN0
-qs95VtMe/vEkr9UW52ERU8KOvdyHBbv8JcxCXoGENlA3rFiWxtrnFtes7nP9bZSR
-1p/Lj3rCx56at9GT3+XER3Hj0q+my+d9ZFyw5QEEeSMe2oEcBxQ=
-=dYlb
+iQIzBAEBCgAdFiEE1vdkpuJ0TDta0yaldAAsx1ldkGwFAms2ubYACgkQdAAsx1ld
+kGwaZhAAps8rRJjw791TIgnlghc06A71Qflvs5KUZjuXNjzVq5ciTPJ4feKfGlIY
+T8axQuBEnMXlGiZ9J3BMtzL1e2IkCA8bBKblcDaY3w5v7YAcDZAk0cGj0g+0zIUZ
++XJuwz3Dy9DrKlAItKrjalibsQPhPhK7YvSWS8P2/yzyoP1nh1TUmTRzG5AdEJ3M
+dJ0m22jPs/Kuv4w4Y+i8zPZPWUWNfjH9HeHl1Gr5ACqdKjT38Kmg7SRoXfLsqzNo
+pz0bpwD3+73JiysXMmfot4+54te1Pq1P/ZcdzRStCl1bBhE+zy8vS2eNRTlzoecr
+yavRh5cbR5+nQz9gvezhTqhB1Pi8TOmsKFaipycstErpVH7XhlbJulWrAEgWgqNK
+dlHowxOTXuJkWZcDBSwppfQ2TZ3tG5AG8whkZsG7h1xIkeG3m0mIQ2SvHwEKp+XS
+4uduakj8IIgQ1VyzokZ6fcXix/eS0+A7kwdiipzAWONfK0sfkAeIB2VxGMITFuT8
+88q2wmtGPL905CatqyCPWlUlgrkjMUfjWZwFu/8zo6GuWxssqO0Z0B5Mu5AvAR4Q
+Dx0C9Of6rlk7dAB1BvT+wNY8LlQdwh1txH5XIPvG4wmznyj1d/vtDcU/p7E52RZQ
+NIWfCHDHGk6yAFVFRAm5m6BBj/rhM/PdtxJuSa5VB/buevuHax0=
+=EAYC
 -----END PGP SIGNATURE-----
